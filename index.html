@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>HACK3 — Create. Break. Rebuild.</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0a;color:#0f0;font-family:'Courier New',monospace;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.scanline{position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,255,0,.03) 2px,rgba(0,255,0,.03) 4px);pointer-events:none;z-index:10}
+.container{text-align:center;padding:2rem;max-width:600px;position:relative}
+.prompt{text-align:left;margin-bottom:2rem;font-size:.9rem;line-height:2}
+.dim{opacity:.3}
+.blink{animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+h1{font-size:4rem;font-weight:400;margin-bottom:.5rem;text-shadow:0 0 20px rgba(0,255,0,.3)}
+.sub{opacity:.5;margin-bottom:2rem;font-size:.85rem}
+.art{font-size:.6rem;line-height:1.2;opacity:.4;margin-bottom:2rem;white-space:pre}
+.enter{display:inline-block;padding:.5rem 1.5rem;border:1px solid #0f0;color:#0f0;text-decoration:none;transition:all .3s;font-family:inherit}
+.enter:hover{background:#0f0;color:#000}
+</style>
+</head>
+<body>
+<div class="scanline"></div>
+<div class="container">
+<div class="prompt">
+<span class="dim">root@hack3:~$</span> echo $MISSION<br>
+<span class="dim">→</span> Create. Break. Rebuild.<br>
+<span class="dim">root@hack3:~$</span> cat /etc/status<br>
+<span class="dim">→</span> OPERATIONAL<br>
+<span class="dim">root@hack3:~$</span> <span class="blink">█</span>
+</div>
+<h1>HACK3</h1>
+<p class="sub">Digital Art · Digital Tools · Digital Rebellion</p>
+<a href="mailto:danebennettwalter@gmail.com?subject=HACK3" class="enter">[ENTER]</a>
+</div>
+</body>
+</html>
